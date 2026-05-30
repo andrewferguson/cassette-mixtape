@@ -1,0 +1,293 @@
+/* ── Layout ── */
+.screen {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+  gap: 1.25rem;
+}
+
+.cassette-output {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* ── Typography ── */
+.app-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #111;
+}
+
+.playlist-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111;
+}
+
+.screen-hint {
+  color: #555;
+  max-width: 420px;
+  text-align: center;
+}
+
+.tape-summary {
+  font-size: 1rem;
+  color: #444;
+  font-variant-numeric: tabular-nums;
+}
+
+.truncation-warning {
+  background: #fff3cd;
+  border: 1px solid #ffc107;
+  border-radius: 6px;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  color: #664d03;
+}
+
+/* ── Inputs ── */
+.input-row {
+  display: flex;
+  gap: 0.5rem;
+  width: 100%;
+  max-width: 520px;
+}
+
+.url-input,
+.key-input {
+  flex: 1;
+  padding: 0.6rem 0.8rem;
+  border: 1.5px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  background: #fff;
+  color: #111;
+  transition: border-color 0.15s;
+}
+
+.url-input:focus,
+.key-input:focus {
+  outline: none;
+  border-color: #555;
+}
+
+/* ── Buttons ── */
+.btn {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.15s, opacity 0.15s;
+}
+
+.btn-primary {
+  background: #222;
+  color: #fff;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: #000;
+}
+
+.btn-primary:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  background: #e8e2db;
+  color: #333;
+}
+
+.btn-secondary:hover {
+  background: #d8d0c7;
+}
+
+.toggle-btn {
+  padding: 0.6rem 0.75rem;
+  background: #e8e2db;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.toggle-btn:hover {
+  background: #d8d0c7;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  color: #666;
+  font-size: 0.875rem;
+  cursor: pointer;
+  text-decoration: underline;
+  padding: 0;
+}
+
+.link-btn:hover {
+  color: #222;
+}
+
+/* ── Key setup ── */
+.key-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  width: 100%;
+  max-width: 520px;
+}
+
+.api-instructions {
+  max-width: 420px;
+  font-size: 0.875rem;
+  color: #555;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+}
+
+.api-instructions ol {
+  margin-top: 0.5rem;
+  padding-left: 1.25rem;
+}
+
+.api-instructions li {
+  margin-top: 0.25rem;
+}
+
+.api-instructions code {
+  background: #f0ece7;
+  padding: 0.1em 0.35em;
+  border-radius: 3px;
+  font-size: 0.8em;
+}
+
+/* ── Inline error ── */
+.inline-error {
+  color: #c0392b;
+  font-size: 0.875rem;
+  max-width: 520px;
+  width: 100%;
+}
+
+/* ── Loading ── */
+.loading-screen {
+  gap: 1.5rem;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid #ddd;
+  border-top-color: #444;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+/* ── Error screen ── */
+.error-message {
+  color: #c0392b;
+  font-size: 1rem;
+  max-width: 480px;
+  text-align: center;
+}
+
+/* ── Cassette output ── */
+.sides-container {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+}
+
+@media (max-width: 768px) {
+  .sides-container {
+    flex-direction: column;
+  }
+}
+
+/* ── Side list ── */
+.side-list {
+  flex: 1;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.side-label {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #111;
+  border-bottom: 2px solid #111;
+  padding-bottom: 0.4rem;
+}
+
+.side-empty {
+  color: #999;
+  font-style: italic;
+}
+
+.track-list {
+  list-style: decimal;
+  padding-left: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.track-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.track-title {
+  color: #222;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.track-duration {
+  color: #666;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.side-footer {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: #555;
+  border-top: 1px solid #eee;
+  padding-top: 0.5rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.blank-time {
+  color: #999;
+}

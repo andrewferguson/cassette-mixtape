@@ -1,0 +1,22 @@
+{
+  "name": "cassette-mixtape",
+  "version": "1.0.0",
+  "description": "Turn a YouTube playlist into a cassette tape track listing",
+  "source": "index.html",
+  "scripts": {
+    "start": "parcel",
+    "build": "parcel build --public-url ./"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "browserslist": "> 0.5%, last 2 versions, not dead",
+  "dependencies": {
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4",
+    "playwright": "^1.60.0"
+  }
+}
